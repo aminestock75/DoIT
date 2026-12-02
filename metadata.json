@@ -1,0 +1,6 @@
+{
+  "name": "مِنجَز — إدارة المهام اليومية",
+  "description": "تطبيق عربي حديث لإدارة المهام اليومية، تنظيم الأولويات، تتبع المهام الفرعية، وجلسات التركيز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
